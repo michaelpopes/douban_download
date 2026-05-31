@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE / Editor config
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Selenium WebDriver & Download Output Files
+# Exclude the downloaded tag HTML files from git tracking
+tab-*.html
+
+# Logs
+*.log
+chromedriver
+geckodriver
